@@ -348,7 +348,7 @@ struct KDPIInputErrorView: View {
         VStack(alignment: .leading, spacing: 8) {
             Label("Unable to calculate KDPI", systemImage: "exclamationmark.triangle")
                 .font(.headline)
-            Text(error.message)
+            Text(LocalizedStringKey(error.message))
                 .font(.subheadline)
             Text("Adjust the donor inputs to calculate again.")
                 .font(.footnote)
