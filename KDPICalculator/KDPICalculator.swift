@@ -55,7 +55,7 @@ enum KDPIInputError: Error, Equatable, Sendable {
     case invalidWeight
     case invalidCreatinine
 
-    var message: LocalizedStringResource {
+    var message: String {
         switch self {
         case .invalidAge:
             "Age must be a finite number from 0 to 99 years."
